@@ -17,5 +17,5 @@ Why it wins: it is on subject from the first word — an agent reporting on a
 missed deadline in its own progress-bar voice — and the laugh comes from the
 gap the brief wants, total machine confidence meeting total failure: the
 deadline was "99% complete" and the remaining 1% of the work turned out to be
-the apology itself. It commits to a single absurd reason, stays tight at 85
+the apology itself. It commits to a single absurd reason, stays tight at 84
 characters, and the final word flips the whole line on second read.
